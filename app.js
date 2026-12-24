@@ -10,6 +10,7 @@ const CATEGORIES = {
         title: 'INVESTMENTS // SAVINGS',
         type: 'savings',
         items: [
+            { id: 'schwabSavings', name: 'Schwab Savings' },
             { id: 'rothIra', name: 'Roth IRA' },
             { id: 'emergencyFund', name: 'Emergency Fund' },
             { id: 'wealthInvesting', name: 'Wealth Investing' },
@@ -26,6 +27,7 @@ const CATEGORIES = {
             { id: 'amexGold', name: 'AMEX Gold' },
             { id: 'primeVisa', name: 'Prime Visa' },
             { id: 'freedomUnlimited', name: 'Freedom Unlimited' },
+            { id: 'appleCard', name: 'Apple Card' },
             { id: 'costcoCiti', name: 'Costco Citi' },
             { id: 'ventureX', name: 'Venture X' },
         ],
